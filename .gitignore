@@ -1,0 +1,17 @@
+# Senhas e credenciais
+.env
+.env.*
+!.env.exemplo
+
+# Dados de clientes, conversas e banco local
+dados/
+*.db
+*.sqlite
+*.csv
+*.log
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
