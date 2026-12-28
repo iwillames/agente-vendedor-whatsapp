@@ -1,0 +1,15 @@
+codigo;produto;grupo;unidade;preco;peso_caixa_kg;apelidos
+EX001;Picanha bovina resfriada;Bovinos;KG;69,90;20;picanha
+EX002;Contrafilé bovino resfriado;Bovinos;KG;44,90;20;contra file,contrafile,file de lombo
+EX003;Alcatra bovina com maminha;Bovinos;KG;39,90;22;alcatra,maminha
+EX004;Coxão mole bovino;Bovinos;KG;34,90;22;chã de dentro,cha de dentro
+EX005;Patinho bovino;Bovinos;KG;33,90;22;patinho
+EX006;Acém bovino;Bovinos;KG;27,90;22;acem
+EX007;Costela bovina ripa;Bovinos;KG;22,90;25;costela de boi,costela
+EX008;Carne moída bovina pacote 1 kg;Bovinos;UN;26,90;;carne moida,moida
+EX009;Costelinha suína;Suínos;KG;24,90;15;costela de porco,costela suina
+EX010;Lombo suíno sem osso;Suínos;KG;21,90;15;lombo de porco
+EX011;Linguiça toscana pacote 5 kg;Linguiças;UN;84,90;;linguica,toscana,calabresa fresca
+EX012;Frango inteiro congelado;Aves;KG;10,90;20;frango,galeto
+EX013;Peito de frango com osso;Aves;KG;13,90;20;peito,peito de frango
+EX014;Coxa e sobrecoxa de frango;Aves;KG;9,90;20;coxa,sobrecoxa

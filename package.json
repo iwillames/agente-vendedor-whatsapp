@@ -1,0 +1,17 @@
+{
+  "name": "agente-vendedor-whatsapp",
+  "version": "1.0.0",
+  "description": "Vendedor com IA: conversa com o cliente, monta o pedido e mostra para conferência",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node vendedor/servidor.js",
+    "test": "node --test testes/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
